@@ -1,1 +1,2 @@
-- [Principios|Principios]
+- [Tecnología](Tecnología)
+- [Arquitectura de Datos](ArquitecturaDatos)
