@@ -1,2 +1,2 @@
 - [Tecnología](Tecnología)
-- [Arquitectura de Datos](ArquitecturaDatos)
+- [Modelo de Datos](Modelo-de-Datos)
