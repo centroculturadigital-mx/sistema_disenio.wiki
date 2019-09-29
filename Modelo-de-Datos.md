@@ -1,3 +1,0 @@
-- [Directorio](Directorio)
-- [Archivo](Archivo)
-- [Acceso](Acceso)
