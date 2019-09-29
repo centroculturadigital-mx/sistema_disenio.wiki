@@ -1,0 +1,4 @@
+- **nombre**: *String*
+- **archivos**: *[Archivo]*
+- **accesos**: *[Acceso]*
+- **publico**: *Boolean*
