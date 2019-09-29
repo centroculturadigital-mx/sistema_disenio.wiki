@@ -1,4 +1,9 @@
-- **nombre**: *String*
-- **archivos**: *[Archivo]*
-- **accesos**: *[Acceso]*
-- **publico**: *Boolean*
+- **nombreOriginal**: *String*
+- **nombreArchivo**: *String*
+- **extension**: *{ type: String, enum: EXTENSIONES }*
+- **tipo**: *String*
+- **mimetype**: *String*
+- **destino**: *String*
+- **ruta**: *String*
+- **tamanno**: *String*
+- **codificacion**: *String*
